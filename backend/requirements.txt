@@ -1,0 +1,8 @@
+# Sentiment Analysis Chatbot - Dependencies
+
+# Testing Framework
+pytest>=7.0.0
+pytest-cov>=4.0.0  # Optional: for coverage reports
+
+# No external dependencies required for core functionality
+# The chatbot uses only Python standard library for lightweight deployment
